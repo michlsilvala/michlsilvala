@@ -1,4 +1,3 @@
-## Olá, eu sou o Michel 👋
 
 Estudante de **Sistemas de Informação** (3º período) na UniFAP e **técnico em Informática** pelo IF Sertão-PE. Sou estagiário de desenvolvimento na **NexTI**, o setor de estágio da UniFAP, e busco **estágio remoto em desenvolvimento de software**.
 
