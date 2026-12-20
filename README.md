@@ -10,7 +10,6 @@ Estudante de **Sistemas de Informação** (3º período) na UniFAP e **técnico 
 
 - **Cantinho da Leitura** (Projeto Integrador, UniFAP): biblioteca virtual acessível, com livros em PDF e audiobooks, feita para uma ONG parceira por uma equipe de 7 pessoas. Fui o maior contribuidor em commits e trabalhei no backend (API REST em Ruby on Rails, regras de acesso, testes) e no frontend em Vue.js, com PostgreSQL e Scrum.
 - **[Portal da Transparência dos Transportes Municipais](https://github.com/michlsilvala/frontend-prefeitura):** rotas georreferenciadas, veículos e contratos do transporte municipal, organizados conforme as diretrizes do TCE-PE. Feito com HTML, CSS e JavaScript, publicado no GitHub Pages e entregue ao município.
-- **[crud-biblioteca-livros](https://github.com/michlsilvala/crud-biblioteca-livros):** CRUD para praticar Vue.js, Express, Node.js, Prisma e PostgreSQL.
 
 ### Tecnologias
 
